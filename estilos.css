@@ -1,0 +1,297 @@
+* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 19px;
+    background: white; /* evita laterales blancos raros */
+}
+
+p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* WRAPPER */
+.wrapper {
+    width: 100%;
+    background: white; 
+    /* quitar max-width: 1600px; */
+    box-shadow: 0 0 25px rgba(0,0,0,0.08);
+}
+
+
+/* HEADER */
+.header {
+    min-height: 122px;
+    background: #d49f00;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    width: 160px;
+}
+
+/* MENÚ */
+.menu {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+/* PÁGINAS */
+.pagina {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* SECCIONES CON ALTURA FLEXIBLE */
+.pagina1 { min-height: 720px; }
+.pagina2 { min-height: 795px; }
+.pagina3 { min-height: 1020px; }
+.pagina4 { min-height: 800px; }
+.pagina5 { min-height: 1020px; }
+.pagina6 { min-height: 1080px; }
+.pagina7 { min-height: 580px; }
+.pagina8 { min-height: 1180px; }
+.pagina9 { min-height: 655px; }
+
+.amarilla { background: #f5b400; }
+.blanca { background: #ffffff; }
+
+/* CONTENEDOR */
+.contenedor {
+    max-width: 1200px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* evita amontonamiento */
+}
+
+/* TEXTOS */
+.texto-blanco {
+    color: white;
+    max-width: 50%;
+}
+
+.texto-blanco p {
+    margin-bottom: 45px;
+}
+
+.texto {
+    max-width: 45%;
+}
+
+/* TIPOGRAFÍA */
+h1 {
+    font-size: 60px;
+    margin-bottom: 30px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 42px;
+    margin-bottom: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.titulo-grande,
+.titulo-negro {
+    font-weight: 800;
+}
+
+/* DESCRIPCIONES */
+.descripcion-seccion {
+    max-width: 750px;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+/* IMÁGENES RESPONSIVE */
+.img-principal,
+.img-media,
+.img-grande {
+    max-width: 100%;
+    height: auto;
+}
+
+/* BOTÓN */
+.boton {
+    background: #007bff;
+    color: white;
+    padding: 20px 45px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* TARJETAS */
+.tarjetas {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tarjetas div {
+    background: white;
+    width: 320px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.tarjetas > div > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.precio {
+    font-size: 32px;
+    color: red;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* EQUIPO */
+.equipo-texto {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.redes-equipo {
+    margin-top: 15px;
+}
+
+.redes-equipo img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    margin: 0 6px;
+    cursor: pointer;
+}
+
+/* FONDO */
+.fondo {
+    background: url("imagenes/FONDO.jpg") center / cover no-repeat;
+    color: white;
+}
+
+/* ESTADÍSTICAS */
+.estadisticas {
+    display: flex;
+    gap: 180px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* BLOG */
+.item img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.blog-tarjetas div {
+    background: #e0e0e0;
+    min-height: 500px;
+}
+
+/* BLOG TEXTO */
+.blog-fecha {
+    color: #007bff;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.leer-mas {
+    color: #007bff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    background: #333;
+    color: white;
+}
+
+.footer-contenido {
+    max-width: 1200px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-col p {
+    margin-bottom: 10px;
+}
+
+.icono-avion {
+    width: 45px;
+    margin: 15px 0;
+}
+
+/* REDES */
+.redes img {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+    margin-right: 10px;
+    display: block;
+}
+
+.imagen-redes {
+    width: 80%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    .texto,
+    .texto-blanco {
+        max-width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu {
+        justify-content: center;
+    }
+}
+
+/* EXCEPCIÓN PÁGINA 2 */
+.pagina2 .texto,
+.pagina2 .texto p,
+.pagina2 h1,
+.pagina2 h2 {
+    color: black;
+}
